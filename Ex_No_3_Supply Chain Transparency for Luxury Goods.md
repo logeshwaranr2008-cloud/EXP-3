@@ -12,6 +12,8 @@ The ownership of the product can be transferred securely.
 
 Buyers can verify the product’s authenticity.
 
+### Developed By:LOGESHWARAN R
+### Reg NO: 212225040205
 
 # Program:
 ```
@@ -49,14 +51,17 @@ contract LuxurySupplyChain {
 }
 ```
 # Expected Output:
-A luxury good (e.g., a Rolex watch) is registered on-chain.
+## A luxury good (e.g., a Rolex watch) is registered on-chain:
 
+<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/7a73cad3-da3d-4412-b67a-9d64c6e0af60" />
 
-Ownership is transferred at every checkpoint.
+## Ownership is transferred at every checkpoint:
 
+<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/caf0dbd3-5142-4a53-8ac3-cb17b7c56750" />
 
-Buyers can check the authenticity before purchasing.
+## Buyers can check the authenticity before purchasing:
 
+<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/94564da5-e422-4056-beed-3e67be2f5734" />
 
 # High-Level Overview:
 Helps prevent counterfeit luxury goods.
@@ -66,3 +71,4 @@ Teaches real-world supply chain use cases.
 
 # RESULT : 
 
+Thus, the smart contract that tracks the supply chain of luxury goods is successfully implemented and the output is verified.
